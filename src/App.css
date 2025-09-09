@@ -1,0 +1,100 @@
+
+#root {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0;
+  text-align: center;
+}
+
+.texto {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  padding: 4rem 2rem;
+  box-sizing: border-box;
+  background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+	background-size: 400% 400%;
+	animation: gradient 15s ease infinite;
+  color: white;
+  width: 100%;
+}
+
+@keyframes gradient {
+	0% {
+		background-position: 0% 50%;
+	}
+	50% {
+		background-position: 100% 50%;
+	}
+	100% {
+		background-position: 0% 50%;
+	}
+}
+
+
+.card {
+  padding: 2em;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  margin-bottom: 2rem;
+  width: 80%;
+  max-width: 500px;
+}
+
+.texto select, .texto input, .texto button {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.texto button {
+    background-color: #646cff;
+    color: white;
+    cursor: pointer;
+    border: none;
+    font-size: 1.2rem;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.texto button:hover {
+    background-color: #535bf2;
+}
+
+.texto h1 {
+    font-size: 2em;
+    margin-bottom: 1rem;
+}
+
+.texto p {
+    font-size: 1.2rem;
+}
+
+
+/* Responsive styles */
+@media (min-width: 768px) {
+  .texto {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 2rem;
+  }
+  .card {
+      width: calc(50% - 4rem);
+  }
+}
+
+@media (min-width: 1024px) {
+    .card {
+        width: calc(33% - 4rem);
+    }
+}
